@@ -1,0 +1,22 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.blend1
+*.tsbuildinfo
+
+# Secrets & local files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+.DS_Store
+Thumbs.db
+
+# Source code kept private until public release
+/client/
+/server/
+/blender/
+/shared/
+/PLAYTEST.md
