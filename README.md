@@ -2,8 +2,6 @@
 
 > **One duel. Three interconnected worlds. Total team warfare.**
 
-![GONAWORLD Twilight Forest Key Art](./showcase/forest_lake.jpg)
-
 **GONAWORLD** is an original, real-time **3v3 asymmetric multiplayer anime action game** currently in active development.
 
 Unlike traditional arena fighters where everyone shares the same screen, every player on a squad operates inside a **different interconnected realm**—all synchronized live. Victory takes timing, intuition, coordination, and breaking the opposing team before they break you.
@@ -25,14 +23,6 @@ Unlike traditional arena fighters where everyone shares the same screen, every p
 - **Interactive 3D & Rendering — Three.js + HTML5 Canvas:** `GLTFLoader`, `AnimationMixer`, `UnrealBloomPass` post-processing, ACES Filmic tone mapping, particle systems, and parallax camera choreography.
 - **Real-Time Networking — Node.js + Socket.IO:** Authoritative room-based server synchronizing match state, role slots, team balancing, and cross-world events at low latency.
 - **Client Architecture — React 18 + TypeScript + Vite:** Typed UI state, responsive battle HUD, and zero-dependency procedural sound effects via the **Web Audio API**.
-
----
-
-## 3D Pipeline Preview
-
-![Blender 5.1 Cursed Shrine Asset Preview](./showcase/cursed_shrine.png)
-
-*Procedural shrine & floating cursed blade authored, animated, and exported to `.glb` via Blender 5.1 Python scripting.*
 
 ---
 
