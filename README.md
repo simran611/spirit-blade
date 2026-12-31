@@ -1,8 +1,8 @@
-# GONAWORLD
+# SPIRIT BLADE
 
 > **One duel. Three interconnected worlds. Total team warfare.**
 
-**GONAWORLD** is an original, real-time **3v3 asymmetric multiplayer anime action game** currently in active development.
+**SPIRIT BLADE** is an original, real-time **3v3 asymmetric multiplayer anime action game** currently in active development.
 
 Unlike traditional arena fighters where everyone shares the same screen, every player on a squad operates inside a **different interconnected realm**—all synchronized live. Victory takes timing, intuition, coordination, and breaking the opposing team before they break you.
 
